@@ -1,0 +1,10 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+**/.DS_Store
+.ipynb_checkpoints/
+*.mat
+
+# Additional files
+#results/*
+old/*
